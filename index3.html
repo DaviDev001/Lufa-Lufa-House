@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz Lufa-Lufa</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-yellow-50 min-h-screen flex flex-col justify-center items-center font-sans">
+
+  <div class="w-full max-w-2xl bg-white/80 shadow-lg rounded-2xl p-8 text-center border border-yellow-200">
+    <h1 class="text-3xl font-bold mb-6">
+      <span class="text-black">Quiz </span>
+      <span class="text-yellow-500">Lufa-Lufa</span>
+    </h1>
+
+    <!-- Container do quiz -->
+    <div id="quiz-container" class="space-y-6"></div>
+
+    <!-- Resultado -->
+    <div id="result-container" class="hidden mt-6 space-y-4">
+      <p id="result-text" class="text-lg font-medium"></p>
+      <div id="wrong-answers" class="text-left text-red-600"></div>
+      <button onclick="restartQuiz()" 
+        class="bg-black text-white px-5 py-2 rounded-full shadow-md hover:bg-yellow-500 hover:text-black transition">
+        Reiniciar Quiz
+      </button>
+    </div>
+  </div>
+
+  <script>
+    const questions = [
+      {
+        question: "Quem é o fundador da Lufa-Lufa?",
+        options: ["Helga Hufflepuff", "Rowena Ravenclaw", "Godric Gryffindor", "Salazar Slytherin"],
+        answer: 0
+      },
+      {
+        question: "Qual a qualidade principal dos membros da Lufa-Lufa?",
+        options: ["Astúcia", "Coragem", "Lealdade", "Inteligência"],
+        answer: 2
+      },
+      {
+        question: "Qual é o animal símbolo da casa?",
+        options: ["Leão", "Texugo", "Águia", "Serpente"],
+        answer: 1
+      }
+    ];
+
+    let currentQuestion = 0;
+    let score = 0;
+    let wrongAnswers = [];
+
+    const quizContainer = document.getElementById("quiz-container");
+    const resultContainer = document.getElementById("result-container");
+    const resultText = document.getElementById("result-text");
+    const wrongAnswersDiv = document.getElementById("wrong-answers");
+
+    function loadQuestion() {
+      quizContainer.innerHTML = "";
+
+      if (currentQuestion < questions.length) {
+        const q = questions[currentQuestion];
+        const questionEl = document.createElement("h2");
+        questionEl.className = "text-xl font-semibold text-gray-800";
+        questionEl.textContent = q.question;
+        quizContainer.appendChild(questionEl);
+
+        q.options.forEach((option, index) => {
+          const btn = document.createElement("button");
+          btn.textContent = option;
+          btn.className =
+            "block w-full text-left bg-black text-white px-4 py-2 rounded-full shadow-md hover:bg-yellow-500 hover:text-black transition my-2";
+          btn.onclick = () => checkAnswer(index);
+          quizContainer.appendChild(btn);
+        });
+      } else {
+        showResult();
+      }
+    }
+
+    function checkAnswer(selected) {
+      const q = questions[currentQuestion];
+      if (selected === q.answer) {
+        score++;
+      } else {
+        wrongAnswers.push({
+          question: q.question,
+          chosen: q.options[selected],
+          correct: q.options[q.answer]
+        });
+      }
+      currentQuestion++;
+      loadQuestion();
+    }
+
+    function showResult() {
+      quizContainer.classList.add("hidden");
+      resultContainer.classList.remove("hidden");
+      resultText.textContent = `Você acertou ${score} de ${questions.length} questões!`;
+
+      wrongAnswersDiv.innerHTML = "";
+      if (wrongAnswers.length > 0) {
+        wrongAnswersDiv.innerHTML = "<h3 class='font-bold'>Questões erradas:</h3>";
+        wrongAnswers.forEach(item => {
+          wrongAnswersDiv.innerHTML += `
+            <p><strong>Pergunta:</strong> ${item.question}</p>
+            <p><span class="text-red-600">Sua resposta:</span> ${item.chosen}</p>
+            <p><span class="text-green-600">Correta:</span> ${item.correct}</p>
+            <hr class="my-2">
+          `;
+        });
+      }
+    }
+
+    function restartQuiz() {
+      currentQuestion = 0;
+      score = 0;
+      wrongAnswers = [];
+      quizContainer.classList.remove("hidden");
+      resultContainer.classList.add("hidden");
+      loadQuestion();
+    }
+
+    loadQuestion();
+  </script>
+
+</body>
+</html>

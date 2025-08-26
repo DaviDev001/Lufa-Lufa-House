@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Casa Lufa-Lufa | Hogwarts</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body class="bg-gray-900 text-gray-100 font-montserrat">
+    <!-- Navbar -->
+    <nav class="fixed top-0 w-full bg-orange-600 shadow-lg z-50">
+        <div class="container mx-auto px-6 py-3 flex justify-between items-center">
+            <div class="flex items-center">
+                <h1 class="font-cinzel text-2xl font-bold">
+                    <span class="text-white">Casa</span>
+                    <span class="gold-text hover-glow"> Lufa-Lufa</span>
+                </h1>
+            </div>
+            <div class="hidden md:flex space-x-8">
+                <a href="#sobre" class="text-white hover:text-yellow-300 transition duration-300">Sobre</a>
+                <a href="#valores" class="text-white hover:text-yellow-300 transition duration-300">Valores</a>
+                <a href="#membros" class="text-white hover:text-yellow-300 transition duration-300">Membros</a>
+                <a href="index2.html" target="_blank" class="text-white hover:text-yellow-300 transition duration-300 font-bold px-4 py-2 border border-yellow-500 rounded hover:bg-yellow-500">
+                    Quiz
+                </a>
+            </div>
+            
+            </div>
+            <button class="md:hidden text-white focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative h-screen flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 hero-bg"></div>
+        <div class="absolute inset-0 bg-black opacity-50"></div>
+        <div class="container mx-auto px-6 z-10 text-center">
+            <h1 class="font-cinzel text-5xl md:text-7xl font-bold mb-6 text-white animate-fade-in">
+                Nós somos a <span class="gold-text">Casa Lufa-Lufa</span>
+            </h1>
+            <p class="text-xl md:text-2xl mb-8 max-w-2xl mx-auto text-gray-200">
+                O lar dos justos, leais e trabalhadores. Aqui, valorizamos cada indivíduo e celebramos o poder da dedicação e da paciência.
+            </p>
+            <a href="#sobre" class="bg-yellow-500 hover:bg-yellow-600 text-gray-900 font-bold py-3 px-8 rounded-full text-lg transition duration-300 transform hover:scale-105 pulse">
+                Conheça mais
+            </a>
+        </div>
+    </section>
+
+    <!-- Sobre Section -->
+    <section id="sobre" class="py-20 section-dark">
+        <div class="container mx-auto px-6">
+            <h2 class="font-cinzel text-4xl font-bold mb-16 text-center gold-text">
+                <span class="hover-glow">Sobre Nossa Casa</span>
+            </h2>
+            <div class="max-w-4xl mx-auto">
+                <div class="mb-8">
+                    <h3 class="font-cinzel text-2xl gold-text mb-4">Fundada por Helga Hufflepuff</h3>
+                    <p class="text-gray-300 leading-relaxed">
+                        A Casa Lufa-Lufa foi fundada por Helga Hufflepuff, uma das quatro grandes bruxas que estabeleceram Hogwarts. Diferente das outras fundadoras, Helga valorizava todos os estudantes igualmente, aceitando em sua casa aqueles que demonstravam trabalho duro, paciência, lealdade e justiça.
+                    </p>
+                </div>
+                <div class="mb-8">
+                    <h3 class="font-cinzel text-2xl gold-text mb-4">Nossa Filosofia</h3>
+                    <p class="text-gray-300 leading-relaxed">
+                        Na Lufa-Lufa, acreditamos que o verdadeiro caráter de uma pessoa é revelado através de suas ações e dedicação, não apenas por talentos inatos. Valorizamos o esforço contínuo, o tratamento justo a todos e a construção de relacionamentos genuínos baseados na confiança mútua.
+                    </p>
+                </div>
+                <div>
+                    <h3 class="font-cinzel text-2xl gold-text mb-4">Nossa Sala Comunal</h3>
+                    <p class="text-gray-300 leading-relaxed">
+                        Localizada perto das cozinhas, nossa sala comunal é acolhedora e aconchegante, decorada em tons de amarelo e preto, com plantas penduradas e pequenas janelas redondas que dão para os campos gramados. É um espaço onde todos se sentem em casa, cercados pelo calor e pela hospitalidade que são marcas registradas da Lufa-Lufa.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Valores Section -->
+    <section id="valores" class="py-20 bg-gray-800">
+        <div class="container mx-auto px-6">
+            <h2 class="font-cinzel text-4xl font-bold mb-16 text-center gold-text">
+                <span class="hover-glow">Nossos Valores</span>
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Card 1 -->
+                <div class="bg-gray-900 border border-yellow-500 rounded-lg p-8 transition duration-500 card-hover">
+                    <div class="text-yellow-500 text-4xl mb-4">
+                        <svg class="w-12 h-12 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path>
+                        </svg>
+                    </div>
+                    <h3 class="font-cinzel text-xl gold-text text-center mb-4">Trabalho Duro</h3>
+                    <p class="text-gray-300 text-center">
+                        Valorizamos a dedicação e o esforço contínuo. Acreditamos que a persistência é a chave para o verdadeiro sucesso.
+                    </p>
+                </div>
+                
+                <!-- Card 2 -->
+                <div class="bg-gray-900 border border-yellow-500 rounded-lg p-8 transition duration-500 card-hover">
+                    <div class="text-yellow-500 text-4xl mb-4">
+                        <svg class="w-12 h-12 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15l8-8m0 0l-8-8m8 8H4"></path>
+                        </svg>
+                    </div>
+                    <h3 class="font-cinzel text-xl gold-text text-center mb-4">Lealdade</h3>
+                    <p class="text-gray-300 text-center">
+                        Ser leal é estar presente nos bons e maus momentos. Nossos membros são conhecidos por sua confiabilidade e apoio incondicional.
+                    </p>
+                </div>
+                
+                <!-- Card 3 -->
+                <div class="bg-gray-900 border border-yellow-500 rounded-lg p-8 transition duration-500 card-hover">
+                    <div class="text-yellow-500 text-4xl mb-4">
+                        <svg class="w-12 h-12 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="font-cinzel text-xl gold-text text-center mb-4">Paciência</h3>
+                    <p class="text-gray-300 text-center">
+                        Tudo tem seu tempo. Sabemos esperar e trabalhar silenciosamente até que nossos esforços deem frutos.
+                    </p>
+                </div>
+                
+                <!-- Card 4 -->
+                <div class="bg-gray-900 border border-yellow-500 rounded-lg p-8 transition duration-500 card-hover">
+                    <div class="text-yellow-500 text-4xl mb-4">
+                        <svg class="w-12 h-12 mx-auto" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"></path>
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="font-cinzel text-xl gold-text text-center mb-4">Justiça</h3>
+                    <p class="text-gray-300 text-center">
+                        Acreditamos em tratar todos com equidade e respeito. Nossas ações são guiadas por princípios éticos e morais sólidos.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Membros Section -->
+    <section id="membros" class="py-20 section-dark">
+        <div class="container mx-auto px-6">
+            <h2 class="font-cinzel text-4xl font-bold mb-16 text-center gold-text">
+                <span class="hover-glow">Ser da Lufa-Lufa</span>
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                <!-- Member Feature 1 -->
+                <div class="bg-gray-800 rounded-lg p-6 border-l-4 border-yellow-500 transition duration-300 hover:bg-gray-700">
+                    <h3 class="font-cinzel text-xl gold-text mb-3">Comunidade Acolhedora</h3>
+                    <p class="text-gray-300">
+                        Na Lufa-Lufa, você nunca estará sozinho. Nossa casa é como uma família extensa, onde todos se apoiam e celebram as conquistas uns dos outros.
+                    </p>
+                </div>
+                
+                <!-- Member Feature 2 -->
+                <div class="bg-gray-800 rounded-lg p-6 border-l-4 border-yellow-500 transition duration-300 hover:bg-gray-700">
+                    <h3 class="font-cinzel text-xl gold-text mb-3">Ambiente Sem Competitividade</h3>
+                    <p class="text-gray-300">
+                        Diferente de outras casas, não medimos valor por talentos naturais ou conquistas espetaculares. Aqui, cada passo à frente é celebrado.
+                    </p>
+                </div>
+                
+                <!-- Member Feature 3 -->
+                <div class="bg-gray-800 rounded-lg p-6 border-l-4 border-yellow-500 transition duration-300 hover:bg-gray-700">
+                    <h3 class="font-cinzel text-xl gold-text mb-3">Espaço para Crescer</h3>
+                    <p class="text-gray-300">
+                        Oferecemos um ambiente seguro onde você pode desenvolver suas habilidades no seu próprio ritmo, sem pressões desnecessárias.
+                    </p>
+                </div>
+                
+                <!-- Member Feature 4 -->
+                <div class="bg-gray-800 rounded-lg p-6 border-l-4 border-yellow-500 transition duration-300 hover:bg-gray-700">
+                    <h3 class="font-cinzel text-xl gold-text mb-3">Amizades para a Vida</h3>
+                    <p class="text-gray-300">
+                        Os laços formados na Lufa-Lufa costumam durar para sempre. Nossos membros são conhecidos por manter contato muito depois de deixarem Hogwarts.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="mt-16 text-center">
+                <h3 class="font-cinzel text-2xl gold-text mb-6">Nossos Membros Notáveis</h3>
+                <div class="flex flex-wrap justify-center gap-6">
+                    <div class="relative group">
+                        <div class="w-24 h-24 rounded-full bg-gray-700 overflow-hidden border-2 border-yellow-500 group-hover:border-yellow-300 transition duration-300">
+                            <div class="w-full h-full bg-gray-600 flex items-center justify-center text-yellow-500 text-xl font-bold">Cedrico</div>
+                        </div>
+                        <div class="absolute -bottom-8 left-1/2 transform -translate-x-1/2 opacity-0 group-hover:opacity-100 transition duration-300 bg-gray-800 px-3 py-1 rounded text-sm gold-text whitespace-nowrap">
+                            Cedrico Diggory
+                        </div>
+                    </div>
+                    <div class="relative group">
+                        <div class="w-24 h-24 rounded-full bg-gray-700 overflow-hidden border-2 border-yellow-500 group-hover:border-yellow-300 transition duration-300">
+                            <div class="w-full h-full bg-gray-600 flex items-center justify-center text-yellow-500 text-xl font-bold">Ninfadora</div>
+                        </div>
+                        <div class="absolute -bottom-8 left-1/2 transform -translate-x-1/2 opacity-0 group-hover:opacity-100 transition duration-300 bg-gray-800 px-3 py-1 rounded text-sm gold-text whitespace-nowrap">
+                            Ninfadora Tonks
+                        </div>
+                    </div>
+                    <div class="relative group">
+                        <div class="w-24 h-24 rounded-full bg-gray-700 overflow-hidden border-2 border-yellow-500 group-hover:border-yellow-300 transition duration-300">
+                            <div class="w-full h-full bg-gray-600 flex items-center justify-center text-yellow-500 text-xl font-bold">Newt</div>
+                        </div>
+                        <div class="absolute -bottom-8 left-1/2 transform -translate-x-1/2 opacity-0 group-hover:opacity-100 transition duration-300 bg-gray-800 px-3 py-1 rounded text-sm gold-text whitespace-nowrap">
+                            Newt Scamander
+                        </div>
+                    </div>
+                    <div class="relative group">
+                        <div class="w-24 h-24 rounded-full bg-gray-700 overflow-hidden border-2 border-yellow-500 group-hover:border-yellow-300 transition duration-300">
+                            <div class="w-full h-full bg-gray-600 flex items-center justify-center text-yellow-500 text-xl font-bold">Pomona</div>
+                        </div>
+                        <div class="absolute -bottom-8 left-1/2 transform -translate-x-1/2 opacity-0 group-hover:opacity-100 transition duration-300 bg-gray-800 px-3 py-1 rounded text-sm gold-text whitespace-nowrap">
+                            Pomona Sprout
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 py-10 border-t border-gray-800">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="font-cinzel text-2xl gold-text mb-4">Casa Lufa-Lufa</h2>
+            <p class="text-gray-400 mb-6">Unidos pela lealdade e pelo trabalho</p>
+            <div class="flex justify-center space-x-6 mb-6">
+                <a href="#" class="text-gray-400 hover:text-yellow-500 transition duration-300">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/>
+                    </svg>
+                </a>
+                <a href="#" class="text-gray-400 hover:text-yellow-500 transition duration-300">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                    </svg>
+                </a>
+                <a href="#" class="text-gray-400 hover:text-yellow-500 transition duration-300">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z"/>
+                    </svg>
+                </a>
+            </div>
+            <p class="text-gray-500 text-sm">
+                © 2023 Casa Lufa-Lufa - Hogwarts School of Witchcraft and Wizardry
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // Simple script for smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Mobile menu toggle would go here
+        // This is just a placeholder for the actual implementation
+        const mobileMenuButton = document.querySelector('button.md\\:hidden');
+        mobileMenuButton.addEventListener('click', () => {
+            // Implement mobile menu toggle functionality
+            console.log('Mobile menu clicked');
+        });
+    </script>
+</body>
+</html>

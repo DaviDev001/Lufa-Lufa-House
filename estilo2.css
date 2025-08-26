@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400;600;700&family=Quicksand:wght@300;400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Quicksand', sans-serif;
+            background-color: #f5f5dc;
+            background-image: url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI1MCIgaGVpZ2h0PSI1MCIgdmlld0JveD0iMCAwIDUwIDUwIj48Y2lyY2xlIGN4PSIxMCIgY3k9IjEwIiByPSIxIiBmaWxsPSIjZWVlYzY2IiBvcGFjaXR5PSIwLjMiLz48Y2lyY2xlIGN4PSIzMCIgY3k9IjMwIiByPSIxLjUiIGZpbGw9IiNlZWVjNjYiIG9wYWNpdHk9IjAuMyIvPjwvc3ZnPg==');
+        }
+        
+        .hufflepuff-yellow {
+            background-color: #FFDB00;
+        }
+        
+        .hufflepuff-yellow-text {
+            color: #FFDB00;
+        }
+        
+        .hufflepuff-dark {
+            background-color: #000000;
+        }
+        
+        .hufflepuff-dark-text {
+            color: #000000;
+        }
+        
+        .hufflepuff-light {
+            background-color: #FFF4B1;
+        }
+        
+        .title-font {
+            font-family: 'Crimson Text', serif;
+        }
+        
+        .badger-icon {
+            background-image: url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj48cGF0aCBmaWxsPSIjMDAwMDAwIiBkPSJNNDQ4IDMyYzAgMTcuNy0xNC4zIDMyLTMyIDMySDk2Qzc4LjMgNjQgNjQgNDkuNyA2NCAzMlM3OC4zIDAgOTYgMGgzMjBjMTcuNyAwIDMyIDE0LjMgMzIgMzJ6TTY0IDQ4MGMwIDE3LjcgMTQuMyAzMiAzMiAzMmgzMjBjMTcuNyAwIDMyLTE0LjMgMzItMzJzLTE0LjMtMzItMzItMzJIOTZjLTE3LjcgMC0zMiAxNC4zLTMyIDMyem0wLTM1MmgzODRWMzg0SDY0VjEyOHoiLz48L3N2Zz4=');
+            background-size: contain;
+            background-repeat: no-repeat;
+            background-position: center;
+        }
+        
+        .quiz-option:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        }
+        
+        .quiz-option.correct {
+            background-color: #4CAF50 !important;
+            color: white !important;
+        }
+        
+        .quiz-option.incorrect {
+            background-color: #F44336 !important;
+            color: white !important;
+        }
+        
+        .fade-in {
+            animation: fadeIn 0.5s ease-in-out;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        
+        .pulse {
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+        
+        .house-crest {
+            background-image: url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj48cGF0aCBmaWxsPSIjRkZEMCIgZD0iTTI1NiA0OGMxMTUgMCAyMDggOTMgMjA4IDIwOHMtOTMgMjA4LTIwOCAyMDhTMjA4IDM3MSAyMDggMjU2IDM0MSA0OCAyNTYgNDh6Ii8+PHBhdGggZmlsbD0iIzAwMCIgZD0iTTI1NiAxNjhjNDguNSAwIDg4IDM5LjUgODggODhzLTM5LjUgODgtODggODgtODgtMzkuNS04OC04OCAzOS41LTg4IDg4LTg4em0wIDI0Yy0zNS4zIDAtNjQgMjguNy02NCA2NHMyOC43IDY0IDY0IDY0IDY0LTI4LjcgNjQtNjQtMjguNy02NC02NC02NHoiLz48cGF0aCBmaWxsPSIjMDAwIiBkPSJNMjU2IDI0OGM0LjQgMCA4LTMuNiA4LTh2LTQ4YzAtNC40LTMuNi04LTgtOHMtOCAzLjYtOCA4djQ4YzAgNC40IDMuNiA4IDggOHoiLz48cGF0aCBmaWxsPSIjMDAwIiBkPSJNMjU2IDI4OGM0LjQgMCA4LTMuNiA4LTh2LTQ4YzAtNC40LTMuNi04LTgtOHMtOCAzLjYtOCA4djQ4YzAgNC40IDMuNiA4IDggOHoiLz48L3N2Zz4=');
+            background-size: contain;
+            background-repeat: no-repeat;
+            background-position: center;
+        }

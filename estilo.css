@@ -1,0 +1,36 @@
+.font-cinzel {
+    font-family: 'Cinzel', serif;
+}
+.font-montserrat {
+    font-family: 'Montserrat', sans-serif;
+}
+.gold-text {
+    color: #f1c40f;
+    text-shadow: 0 0 5px rgba(241, 196, 15, 0.5);
+}
+.hover-glow:hover {
+    text-shadow: 0 0 10px rgba(241, 196, 15, 0.8);
+    transition: text-shadow 0.3s ease;
+}
+.card-hover:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(241, 196, 15, 0.2);
+}
+.pulse {
+    animation: pulse 2s infinite;
+}
+@keyframes pulse {
+    0% { box-shadow: 0 0 0 0 rgba(241, 196, 15, 0.4); }
+    70% { box-shadow: 0 0 0 10px rgba(241, 196, 15, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(241, 196, 15, 0); }
+}
+.hero-bg {
+    background-image: url('generated-image.png');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    filter: brightness(0.7);
+}
+.section-dark {
+    background: linear-gradient(135deg, #1a1a1a 0%, #2d3436 100%);
+}

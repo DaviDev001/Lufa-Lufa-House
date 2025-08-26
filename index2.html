@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Casa Lufa-Lufa | Hogwarts</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="estilo2.css">
+</head>
+
+<body class="min-h-screen">
+
+    
+    <!-- Navigation -->
+    <nav class="hufflepuff-dark text-white shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <div class="house-crest w-10 h-10"></div>
+                <span class="title-font text-2xl font-bold hufflepuff-yellow-text">Lufa-Lufa</span>
+            </div>
+            <div class="hidden md:flex space-x-6">
+                <a href="index.html" class="hover:text-yellow-300 transition duration-300">Início</a>
+                <a href="#about" class="hover:text-yellow-300 transition duration-300">Sobre</a>
+                <a href="#quiz" class="hover:text-yellow-300 transition duration-300">Quiz</a>
+                <a href="#members" class="hover:text-yellow-300 transition duration-300">Membros Famosos</a>
+            </div>
+            <button class="md:hidden text-white focus:outline-none">
+                <i class="fas fa-bars text-2xl"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="md:hidden hufflepuff-dark text-white hidden" id="mobileMenu">
+        <div class="container mx-auto px-4 py-2 flex flex-col space-y-3">
+            <a href="index.html" class="hover:text-yellow-300 transition duration-300 py-2">Início</a>
+            <a href="#about" class="hover:text-yellow-300 transition duration-300 py-2">Sobre</a>
+            <a href="#quiz" class="hover:text-yellow-300 transition duration-300 py-2">Quiz</a>
+            <a href="#members" class="hover:text-yellow-300 transition duration-300 py-2">Membros Famosos</a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative overflow-hidden">
+        <div class="hufflepuff-yellow h-1 w-full"></div>
+        <div class="container mx-auto px-4 py-16 md:py-24 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-10 md:mb-0 fade-in">
+                <h1 class="title-font text-4xl md:text-6xl font-bold mb-4 hufflepuff-dark-text">Bem-vindo à <span class="hufflepuff-yellow-text">Lufa-Lufa</span></h1>
+                <p class="text-lg md:text-xl mb-6 text-gray-800">Onde lealdade, paciência e trabalho duro são valorizados acima de tudo.</p>
+                <div class="flex space-x-4">
+                    <a href="index3.html" class="hufflepuff-dark text-white px-6 py-3 rounded-full font-medium hover:bg-gray-900 transition duration-300 shadow-lg">Faça o Quiz</a>
+                    <a href="#about" class="hufflepuff-yellow-text hufflepuff-dark border-2 border-black px-6 py-3 rounded-full font-medium hover:bg-yellow-100 transition duration-300 shadow-lg">Saiba Mais</a>
+                </div>
+            </div>
+        </div>
+        <div class="hufflepuff-dark h-2 w-full"></div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="title-font text-3xl md:text-4xl font-bold text-center mb-12 hufflepuff-dark-text">Sobre <span class="hufflepuff-yellow-text">Lufa-Lufa</span></h2>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-yellow-50 p-6 rounded-lg shadow-md hover:shadow-lg transition duration-300">
+                    <div class="flex justify-center mb-4">
+                        <div class="h-16 w-16 flex items-center justify-center rounded-full hufflepuff-yellow">
+                            <i class="fas fa-heart text-2xl hufflepuff-dark-text"></i>
+                        </div>
+                    </div>
+                    <h3 class="title-font text-xl font-semibold text-center mb-3 hufflepuff-dark-text">Lealdade</h3>
+                    <p class="text-gray-700 text-center">Os Lufa-Lufas são conhecidos por sua lealdade inabalável aos amigos e princípios. Uma vez que você conquista sua confiança, eles estarão ao seu lado em qualquer situação.</p>
+                </div>
+                
+                <div class="bg-yellow-50 p-6 rounded-lg shadow-md hover:shadow-lg transition duration-300">
+                    <div class="flex justify-center mb-4">
+                        <div class="h-16 w-16 flex items-center justify-center rounded-full hufflepuff-yellow">
+                            <i class="fas fa-hourglass-half text-2xl hufflepuff-dark-text"></i>
+                        </div>
+                    </div>
+                    <h3 class="title-font text-xl font-semibold text-center mb-3 hufflepuff-dark-text">Paciência</h3>
+                    <p class="text-gray-700 text-center">Os Lufa-Lufas entendem que as coisas boas levam tempo. Eles enfrentam desafios com calma e determinação, esperando o momento certo para agir.</p>
+                </div>
+                
+                <div class="bg-yellow-50 p-6 rounded-lg shadow-md hover:shadow-lg transition duration-300">
+                    <div class="flex justify-center mb-4">
+                        <div class="h-16 w-16 flex items-center justify-center rounded-full hufflepuff-yellow">
+                            <i class="fas fa-hands-helping text-2xl hufflepuff-dark-text"></i>
+                        </div>
+                    </div>
+                    <h3 class="title-font text-xl font-semibold text-center mb-3 hufflepuff-dark-text">Trabalho Duro</h3>
+                    <p class="text-gray-700 text-center">Os Lufa-Lufas acreditam em conquistar o sucesso através da dedicação e esforço. Não têm medo de arregaçar as mangas e fazer o que precisa ser feito.</p>
+                </div>
+            </div>
+            
+            <div class="mt-12 bg-yellow-50 p-8 rounded-lg shadow-md">
+                <h3 class="title-font text-2xl font-semibold mb-4 hufflepuff-dark-text">História da Casa</h3>
+                <p class="text-gray-700 mb-4">Lufa-Lufa foi fundada por Helga Hufflepuff, uma das quatro fundadoras da Escola de Magia e Bruxaria de Hogwarts. Ela valorizava trabalho duro, paciência, lealdade e justiça acima de tudo.</p>
+                <p class="text-gray-700 mb-4">A sala comunal da Lufa-Lufa fica no porão, próximo à cozinha. É um espaço aconchegante, arredondado e acolhedor, com muitas decorações amarelas e poltronas grandes, além de ter vista para os terrenos da escola através de janelas circulares.</p>
+                <p class="text-gray-700">Nosso fantasma da casa é o Frei Gordo, que foi executado porque membros importantes da igreja desconfiaram de sua habilidade de curar a varíola apenas tocando camponeses com um bastão, e de seu hábito desaconselhado de tirar coelhos do cálice da comunhão.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Famous Members Section -->
+    <section id="members" class="py-16 hufflepuff-light">
+        <div class="container mx-auto px-4">
+            <h2 class="title-font text-3xl md:text-4xl font-bold text-center mb-12 hufflepuff-dark-text">Membros Famosos da <span class="hufflepuff-yellow-text">Lufa-Lufa</span></h2>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition duration-300">
+                    <div class="flex justify-center mb-4">
+                        <div class="h-32 w-32 rounded-full bg-gray-200 overflow-hidden">
+                            <div class="h-full w-full flex items-center justify-center text-5xl">
+                                <i class="fas fa-user hufflepuff-yellow-text"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <h3 class="title-font text-xl font-semibold text-center mb-2 hufflepuff-dark-text">Cedric Diggory</h3>
+                    <p class="text-gray-700 text-center mb-3">Campeão de Hogwarts no Torneio Tribruxo</p>
+                    <p class="text-gray-600 text-sm text-center">"Ele era uma pessoa incrivelmente corajosa, mas sua coragem não era do tipo exibicionista."</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition duration-300">
+                    <div class="flex justify-center mb-4">
+                        <div class="h-32 w-32 rounded-full bg-gray-200 overflow-hidden">
+                            <div class="h-full w-full flex items-center justify-center text-5xl">
+                                <i class="fas fa-user hufflepuff-yellow-text"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <h3 class="title-font text-xl font-semibold text-center mb-2 hufflepuff-dark-text">Ninfadora Tonks</h3>
+                    <p class="text-gray-700 text-center mb-3">Auror e Metamorfomaga</p>
+                    <p class="text-gray-600 text-sm text-center">"Tonks era uma bruxa talentosa, extremamente leal aos amigos e lutou bravamente na Batalha de Hogwarts."</p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition duration-300">
+                    <div class="flex justify-center mb-4">
+                        <div class="h-32 w-32 rounded-full bg-gray-200 overflow-hidden">
+                            <div class="h-full w-full flex items-center justify-center text-5xl">
+                                <i class="fas fa-user hufflepuff-yellow-text"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <h3 class="title-font text-xl font-semibold text-center mb-3 hufflepuff-dark-text">Newt Scamander</h3>
+                    <p class="text-gray-700 text-center mb-3">Magizoólogo e autor de "Animais Fantásticos e Onde Habitam"</p>
+                    <p class="text-gray-600 text-sm text-center">"Newt tinha um coração bondoso e imensa paciência ao lidar com criaturas mágicas, incorporando os verdadeiros valores da Lufa-Lufa."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quiz Section -->
+    <section id="quiz" class
